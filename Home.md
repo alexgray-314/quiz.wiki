@@ -1,5 +1,8 @@
 Welcome to the quiz wiki!
 
-Files are encoded with UTF-8, however older versions used ANSI, and backwards compatability has not yet been added. See encoding page to find out
+Seeing weird symbols in the questions? It's probably an [encoding](https://github.com/JaguarPlugins/quiz/wiki/Encoding) issue.
 
-File format. Compatible with any language or alphabet into English and vice versa. Each question can have more that one answer in both languages
+We provide lots of free quiz files (Eduquas Latin and AQA French GCSE vocabulary lists) but if you want to create your own, check the [file format](https://github.com/JaguarPlugins/quiz/wiki/File-format) first.
+
+### Discord
+If you need help with anything not listed here, please join the [Discord server](https://discord.gg/suxw8Cq)

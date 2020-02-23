@@ -1,4 +1,3 @@
-# File encoding
 From version _1.7.1_ onwards, files should be encoded with **UTF-8**. This is now done automatically with the in-app file creator and editor, but older versions required this to be done manually and with ANSI encoding
 
 ### Changing encoding
